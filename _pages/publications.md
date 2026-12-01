@@ -16,7 +16,7 @@ excerpt: "Publications and manuscripts by Yili Shen."
   <article class="publication-item">
     <div class="publication-meta"><span class="status status--published">Accepted</span><span>2027</span></div>
     <h2>Persistent Activation Steering Disrupts Language-Model Termination: A Failure Mode Distinct from Quality Degradation</h2>
-    <p class="publication-authors"><strong>Yili Shen</strong> et al.</p>
+    <p class="publication-authors"><strong>Yili Shen</strong>, Yijun Tian, Ruomeng Xu, Sayan Chakraborty, Baoyuan Wang, Xiangliang Zhang</p>
     <p class="publication-venue">AAAI 2027.</p>
   </article>
 
