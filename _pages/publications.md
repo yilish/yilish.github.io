@@ -14,9 +14,10 @@ excerpt: "Publications and manuscripts by Yili Shen."
 
 <div class="publication-list">
   <article class="publication-item">
-    <div class="publication-meta"><span class="status status--review">Under review</span><span>2026</span></div>
+    <div class="publication-meta"><span class="status status--published">Accepted</span><span>2027</span></div>
     <h2>Persistent Activation Steering Disrupts Language-Model Termination: A Failure Mode Distinct from Quality Degradation</h2>
-    <p class="publication-venue">Under review.</p>
+    <p class="publication-authors"><strong>Yili Shen</strong> et al.</p>
+    <p class="publication-venue">AAAI 2027.</p>
   </article>
 
   <article class="publication-item">

@@ -73,7 +73,7 @@ redirect_from:
       <img src="/images/publications/activation-steering.png" alt="Persistent concept steering collides with language-model termination near the end of generation">
     </div>
     <div class="featured-publication__body">
-      <span class="status status--review">Under review · 2026</span>
+      <span class="status status--published">AAAI 2027</span>
       <h3>Persistent Activation Steering Disrupts Language-Model Termination</h3>
       <p class="featured-publication__authors"><strong>Yili Shen</strong> et al.</p>
       <p>Persistent steering can preserve fluent output while selectively suppressing termination.</p>
