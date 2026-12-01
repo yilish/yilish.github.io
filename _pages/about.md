@@ -75,7 +75,7 @@ redirect_from:
     <div class="featured-publication__body">
       <span class="status status--published">AAAI 2027</span>
       <h3>Persistent Activation Steering Disrupts Language-Model Termination</h3>
-      <p class="featured-publication__authors"><strong>Yili Shen</strong> et al.</p>
+      <p class="featured-publication__authors"><strong>Yili Shen</strong>, Yijun Tian, Ruomeng Xu, Sayan Chakraborty, Baoyuan Wang, Xiangliang Zhang</p>
       <p>Persistent steering can preserve fluent output while selectively suppressing termination.</p>
     </div>
   </article>
