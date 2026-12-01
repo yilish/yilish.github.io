@@ -11,4 +11,4 @@ redirect_from:
 
 <p><a class="profile-button profile-button--primary" href="/files/yili_shen_resume.pdf">Download resume (PDF)</a></p>
 
-<p class="page-note">Last updated August 2026.</p>
+<p class="page-note">Last updated December 2026.</p>
