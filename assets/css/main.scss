@@ -121,8 +121,7 @@
 }
 
 .featured-publication {
-  display: grid;
-  grid-template-columns: minmax(220px, 32%) minmax(0, 1fr);
+  container-type: inline-size;
   overflow: hidden;
   margin-bottom: 1rem;
   border: 1px solid #d9e2ec;
@@ -131,26 +130,30 @@
 }
 
 .featured-publication__teaser {
-  display: flex;
-  min-height: 180px;
-  align-items: center;
-  justify-content: center;
-  padding: 0.75rem;
-  border-right: 1px solid #e6edf2;
-  background: #f8fafc;
+  display: block;
+  padding: 1rem;
+  border-top: 1px solid #e6edf2;
+  cursor: zoom-in;
 
   img {
     width: 100%;
-    max-height: 190px;
-    margin: 0;
+    height: auto;
+    max-height: 340px;
+    margin: 0 auto;
     object-fit: contain;
+  }
+
+  img:first-child {
+    display: block;
   }
 }
 
 .featured-publication__body {
-  padding: 1rem 1.1rem;
+  padding: 1rem 1.1rem 0.6rem;
+  text-wrap: pretty;
 
   h3 {
+    text-wrap: balance;
     margin: 0.45rem 0 0.4rem;
     font-size: 1rem;
     line-height: 1.35;
@@ -298,52 +301,43 @@
     grid-template-columns: 1fr;
     gap: 0.25rem;
   }
+}
 
-  .featured-publication {
-    grid-template-columns: 1fr;
+/* Center the artwork within exports that have uneven white margins. */
+.featured-publication__teaser {
+  .teaser-emergent-steering,
+  .teaser-latent-rxn-flow,
+  .teaser-agenttrap,
+  .teaser-sensemath {
+    object-fit: cover;
+    object-position: left;
   }
 
-  .featured-publication__teaser {
-    min-height: 0;
-    border-right: 0;
-    border-bottom: 1px solid #e6edf2;
+  .teaser-emergent-steering {
+    aspect-ratio: 1200 / 515;
+    max-width: 790px;
+    object-position: bottom;
+  }
 
-    img {
-      max-height: 220px;
-    }
+  .teaser-latent-rxn-flow {
+    aspect-ratio: 1030 / 787;
+    max-width: 445px;
+  }
+
+  .teaser-agenttrap {
+    aspect-ratio: 1270 / 706;
+    max-width: 611px;
+  }
+
+  .teaser-sensemath {
+    aspect-ratio: 1150 / 956;
+    max-width: 409px;
   }
 }
 
-/* AAAI 2027: give both panels the width of the publication entry. */
-.featured-publication--steering {
-  grid-template-columns: minmax(0, 1fr);
-  container-type: inline-size;
-
-  .featured-publication__body {
-    padding-bottom: 0.6rem;
-    text-wrap: pretty;
-
-    h3 {
-      text-wrap: balance;
-    }
-  }
-}
-
-.steering-figure {
-  display: block;
-  padding: 1rem;
-  border-top: 1px solid #e6edf2;
-  cursor: zoom-in;
-
-  img {
-    width: 100%;
-    max-width: 500px;
-    margin: 0 auto;
-  }
-
-  img:first-child {
-    display: block;
-  }
+.steering-figure img:first-child {
+  max-width: 500px;
+  max-height: none;
 }
 
 /* The 1005 x 827 source has a blank gap between panels at rows 410–460. */
