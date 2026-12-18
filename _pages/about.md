@@ -69,9 +69,9 @@ redirect_from:
 
 <div class="featured-publications">
   <article class="featured-publication">
-    <div class="featured-publication__teaser">
-      <img src="/images/publications/activation-steering.png" alt="Persistent concept steering collides with language-model termination near the end of generation">
-    </div>
+    <a class="featured-publication__teaser" href="/images/publications/activation-steering.png?v=aaai27" title="View full-size figure">
+      <img src="/images/publications/activation-steering.png?v=aaai27" alt="With steering toward a formal style, 91.4% of responses reach the 1,024-token limit. All unsteered responses stop earlier.">
+    </a>
     <div class="featured-publication__body">
       <span class="status status--published">AAAI 2027</span>
       <h3>Persistent Activation Steering Disrupts Language-Model Termination</h3>
