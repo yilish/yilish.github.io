@@ -68,16 +68,17 @@ redirect_from:
 ## Selected Publications
 
 <div class="featured-publications">
-  <article class="featured-publication">
-    <a class="featured-publication__teaser" href="/images/publications/activation-steering.png?v=aaai27" title="View full-size figure">
-      <img src="/images/publications/activation-steering.png?v=aaai27" alt="With steering toward a formal style, 91.4% of responses reach the 1,024-token limit. All unsteered responses stop earlier.">
-    </a>
+  <article class="featured-publication featured-publication--steering">
     <div class="featured-publication__body">
       <span class="status status--published">AAAI 2027</span>
       <h3>Persistent Activation Steering Disrupts Language-Model Termination</h3>
       <p class="featured-publication__authors"><strong>Yili Shen</strong>, Yijun Tian, Ruomeng Xu, Sayan Chakraborty, Baoyuan Wang, Xiangliang Zhang</p>
       <p>Persistent steering can preserve fluent output while selectively suppressing termination.</p>
     </div>
+    <a class="steering-figure" href="/images/publications/activation-steering.png?v=aaai27" title="View full-size figure">
+      <img src="/images/publications/activation-steering.png?v=aaai27" alt="With steering toward a formal style, 91.4% of responses reach the 1,024-token limit. All unsteered responses stop earlier.">
+      <img src="/images/publications/activation-steering.png?v=aaai27" alt="" hidden>
+    </a>
   </article>
 
   <article class="featured-publication">

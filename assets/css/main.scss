@@ -313,3 +313,58 @@
     }
   }
 }
+
+/* AAAI 2027: give both panels the width of the publication entry. */
+.featured-publication--steering {
+  grid-template-columns: minmax(0, 1fr);
+  container-type: inline-size;
+
+  .featured-publication__body {
+    padding-bottom: 0.6rem;
+    text-wrap: pretty;
+
+    h3 {
+      text-wrap: balance;
+    }
+  }
+}
+
+.steering-figure {
+  display: block;
+  padding: 1rem;
+  border-top: 1px solid #e6edf2;
+  cursor: zoom-in;
+
+  img {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  img:first-child {
+    display: block;
+  }
+}
+
+/* The 1005 x 827 source has a blank gap between panels at rows 410–460. */
+@container (min-width: 680px) {
+  .steering-figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: center;
+
+    img:first-child {
+      aspect-ratio: 1005 / 425;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    img:last-child {
+      display: block;
+      aspect-ratio: 1005 / 385;
+      object-fit: cover;
+      object-position: bottom;
+    }
+  }
+}
